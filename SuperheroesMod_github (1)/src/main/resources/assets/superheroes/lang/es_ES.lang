@@ -1,0 +1,8 @@
+itemGroup.superheroes=Superheroes
+item.basic_helmet.name=Casco del Reactor
+item.basic_chest.name=Pechera del Reactor
+item.basic_legs.name=Pantalones del Reactor
+item.basic_boots.name=Botas del Reactor
+item.artillery_module.name=Módulo de Artillería Experimental
+entity.superheroes.Drone.name=Centinela
+entity.superheroes.Sentinel.name=Iron Sentinel

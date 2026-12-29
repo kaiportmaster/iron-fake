@@ -1,0 +1,104 @@
+{
+ "activate": {
+  "category": "player",
+  "sounds": [
+   "activate"
+  ]
+ },
+ "beam_charge": {
+  "category": "player",
+  "sounds": [
+   "beam_charge"
+  ]
+ },
+ "beam_fire": {
+  "category": "player",
+  "sounds": [
+   "beam_fire"
+  ]
+ },
+ "blaster": {
+  "category": "player",
+  "sounds": [
+   "blaster"
+  ]
+ },
+ "boost": {
+  "category": "player",
+  "sounds": [
+   "boost"
+  ]
+ },
+ "boss_roar": {
+  "category": "hostile",
+  "sounds": [
+   "boss_roar"
+  ]
+ },
+ "cannon": {
+  "category": "player",
+  "sounds": [
+   "cannon"
+  ]
+ },
+ "impact": {
+  "category": "player",
+  "sounds": [
+   "impact"
+  ]
+ },
+ "missile": {
+  "category": "player",
+  "sounds": [
+   "missile"
+  ]
+ },
+ "punch": {
+  "category": "player",
+  "sounds": [
+   "punch"
+  ]
+ },
+ "repulsor": {
+  "category": "player",
+  "sounds": [
+   "repulsor"
+  ]
+ },
+ "scanner": {
+  "category": "player",
+  "sounds": [
+   "scanner"
+  ]
+ },
+ "sentinel_death": {
+  "category": "hostile",
+  "sounds": [
+   "sentinel_death"
+  ]
+ },
+ "sentinel_hurt": {
+  "category": "hostile",
+  "sounds": [
+   "sentinel_hurt"
+  ]
+ },
+ "sentinel_idle": {
+  "category": "hostile",
+  "sounds": [
+   "sentinel_idle"
+  ]
+ },
+ "shield": {
+  "category": "player",
+  "sounds": [
+   "shield"
+  ]
+ },
+ "thruster": {
+  "category": "player",
+  "sounds": [
+   "thruster"
+  ]
+ }
+}
